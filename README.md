@@ -62,6 +62,15 @@ fractions alone cluster groups at 0.27. Repairs: raw electron-count Euclid
 Real quantum orbitals are probability amplitudes, not classical patterns;
 s/p/d/f shapes here are sign/node proxies only.
 
+Orbitals deep make100 (orbitals/deep/, breaks kept): **18/20 + 18/20**,
+repair **2/2 + 2/2**. Octet bonds 1.000, noble gate 0.000 vs halogen 1.000,
+stoichiometry NaCl/MgCl2/H2O exact, isotope mass ID 1.000 vs config-only
+0.33, config-only trend Spearman radius 0.929 / ionization 0.952, shell-colour
+ID 0.998, hexagon 3-way RMSE 0.084, crystal order 1.000 defect 0.944 melt
+0.09 anneal 1.000, pi-trap opposition R 0.000 offset R 1.000. Breaks kept:
+random crossover group purity 0.32, pattern fragment leak 0.33; repairs
+valence-block crossover 0.958, coefficient-space gated fragment 1.000.
+
 ## Honest limits
 Classical toy only. Synthetic patterns, architectural exact zeros where
 stated, zero external replication. This is a concept prototype for

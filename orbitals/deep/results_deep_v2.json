@@ -1,0 +1,30 @@
+{
+ "G": {
+  "R1_same_purity": 0.9583333333333334,
+  "R2_leak": 1.0,
+  "R2_nokey": 0.12587228254631455,
+  "R2_key": 1.0,
+  "fragment_equations": 32,
+  "dims": 19,
+  "verdicts": {
+   "R1": true,
+   "R2": true
+  },
+  "score": 2,
+  "total": 2
+ },
+ "H": {
+  "R1_same_purity": 0.9583333333333334,
+  "R2_leak": 1.0,
+  "R2_nokey": -0.10269943418977195,
+  "R2_key": 1.0,
+  "fragment_equations": 32,
+  "dims": 19,
+  "verdicts": {
+   "R1": true,
+   "R2": true
+  },
+  "score": 2,
+  "total": 2
+ }
+}

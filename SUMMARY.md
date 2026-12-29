@@ -11,3 +11,6 @@ Break D13 pi-trap R=0.750 exact opposition, offset +0.10 R=1.000. Detail make100
 
 Orbitals: A/B 14/18+14/18 (48e17902), V2 C/D 4/4+4/4 (32757afe), tests 4/4.
 Verdict YES fits as fingerprint layer; breaks O6/O9/O11/O18 kept. Detail orbitals/SUMMARY.md.
+
+Orbitals deep: E/F 18/20+18/20 (c1ebfbaa), V2 G/H 2/2+2/2 (dad6a9bc), tests 4/4.
+Breaks D9 crossover purity 0.32, D10 pattern fragment 0.33 kept. Detail orbitals/deep/SUMMARY.md.
