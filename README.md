@@ -14,6 +14,14 @@ prototype uses invented patterns only.
 Disability-led work from Fredericton, New Brunswick, Canada.
 Mission: AI for humanity. No one left behind.
 
+## Play it
+
+Playable Muse game, 7 levels + honest-limits quest, live numbers:
+https://muse.ai/s/holographic-data-bubbles-gates-game-xwr6xxxexqnwqxrm/G-hy3Gjh8yCQpFd0ENPoQ4cZ4NUOP_nPjpHLYWpmB0E
+
+Built with Muse. Jean speaks the vision; Muse classifies, models,
+measures, and keeps the breaks.
+
 ## Run it
 ```bash
 python3 run_all.py
