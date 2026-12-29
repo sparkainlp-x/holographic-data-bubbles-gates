@@ -8,3 +8,6 @@ Next: external replication; real crypto/consent design review before any real da
 Deep make100: E/F 19/20+19/20 (PREREG_V3 0229a52e), V4 G/H 3/3+3/3 (f518d033), tests deep 3/3.
 Fragment privacy: ungated 12.5% leak 0.72-0.75, gated no-key 0.13-0.18, with key 0.68-0.71, rotation old key 0.12-0.15.
 Break D13 pi-trap R=0.750 exact opposition, offset +0.10 R=1.000. Detail make100/SUMMARY.md.
+
+Orbitals: A/B 14/18+14/18 (48e17902), V2 C/D 4/4+4/4 (32757afe), tests 4/4.
+Verdict YES fits as fingerprint layer; breaks O6/O9/O11/O18 kept. Detail orbitals/SUMMARY.md.

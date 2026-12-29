@@ -51,6 +51,17 @@ Merge identity decays 0.71 (2 bubbles) to 0.31-0.33 (9). Break kept:
 two-nuclei agreement at exact opposition freezes R=0.750 (pi-trap);
 offset +0.10 rad untwists to 1.000, strength alone does not.
 
+Orbitals round (orbitals/, breaks kept): **14/18 + 14/18**, repair **4/4 + 4/4**.
+Each of the 118 elements is a bubble, its electron configuration the
+fingerprint (Sn: 4d10 5s2 5p2; 20 Aufbau exceptions kept). Gate, Euclid
+identification, and ionization-as-nearest-neighbour (0.82) transfer directly.
+Breaks kept: capacity-normalized fingerprints identify only 0.80-0.82 under
+noise, sampled orbital-shape fragments recover 0.35-0.37 at 12.5%, valence
+fractions alone cluster groups at 0.27. Repairs: raw electron-count Euclid
+1.000, coefficient-space fragment 1.000, valence-count group purity 1.000.
+Real quantum orbitals are probability amplitudes, not classical patterns;
+s/p/d/f shapes here are sign/node proxies only.
+
 ## Honest limits
 Classical toy only. Synthetic patterns, architectural exact zeros where
 stated, zero external replication. This is a concept prototype for
